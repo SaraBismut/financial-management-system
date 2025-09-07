@@ -1,0 +1,301 @@
+expense_id,date,category,description,amount,payment_method
+138,2023-01-03,Clothing,Business expense,1345.73,Digital Wallet
+58,2023-01-07,Furniture,Business expense,989.13,Digital Wallet
+295,2023-01-07,Groceries,Business expense,741.2,Credit Card
+105,2023-01-10,Clothing,Business expense,1540.52,Bank Transfer
+87,2023-01-14,Clothing,Business expense,1322.15,Bank Transfer
+252,2023-01-16,Furniture,Business expense,1290.9,Cash
+161,2023-01-19,Clothing,Business expense,1683.29,Cash
+191,2023-01-21,Electronics,Business expense,436.45,Bank Transfer
+200,2023-01-24,Toys,Business expense,1255.37,Bank Transfer
+85,2023-01-30,Clothing,Business expense,1806.16,Cash
+59,2023-02-01,Groceries,Business expense,183.5,Bank Transfer
+216,2023-02-02,Groceries,Business expense,1081.26,Cash
+23,2023-02-08,Electronics,Business expense,212.14,Cash
+209,2023-02-13,Clothing,Business expense,1259.77,Digital Wallet
+174,2023-02-14,Groceries,Business expense,1998.38,Cash
+178,2023-02-17,Groceries,Business expense,1129.2,Digital Wallet
+153,2023-02-19,Toys,Business expense,245.33,Bank Transfer
+61,2023-02-21,Clothing,Business expense,1452.94,Digital Wallet
+182,2023-02-26,Clothing,Business expense,161.36,Digital Wallet
+159,2023-02-27,Toys,Business expense,1461.12,Digital Wallet
+45,2023-03-02,Clothing,Business expense,158.59,Bank Transfer
+158,2023-03-07,Furniture,Business expense,1435.07,Bank Transfer
+299,2023-03-09,Clothing,Business expense,1782.84,Digital Wallet
+2,2023-03-11,Toys,Business expense,355.6,Cash
+217,2023-03-13,Clothing,Business expense,1763.28,Digital Wallet
+99,2023-03-14,Toys,Business expense,285.55,Cash
+133,2023-03-22,Electronics,Business expense,1596.89,Bank Transfer
+257,2023-03-23,Clothing,Business expense,1659.75,Credit Card
+90,2023-03-27,Electronics,Business expense,1554.94,Cash
+94,2023-03-27,Furniture,Business expense,1997.12,Cash
+120,2023-03-27,Groceries,Business expense,1868.62,Bank Transfer
+132,2023-04-03,Electronics,Business expense,938.73,Cash
+292,2023-04-05,Groceries,Business expense,517.07,Digital Wallet
+71,2023-04-11,Toys,Business expense,564.29,Bank Transfer
+146,2023-04-13,Clothing,Business expense,1482.2,Cash
+123,2023-04-13,Groceries,Business expense,1926.93,Cash
+48,2023-04-15,Clothing,Business expense,1940.98,Digital Wallet
+222,2023-04-16,Furniture,Business expense,961.54,Bank Transfer
+89,2023-04-20,Clothing,Business expense,1582.23,Digital Wallet
+166,2023-04-21,Clothing,Business expense,27.77,Credit Card
+291,2023-04-24,Clothing,Business expense,27.48,Digital Wallet
+219,2023-04-25,Furniture,Business expense,1500.29,Cash
+52,2023-04-27,Furniture,Business expense,1955.07,Credit Card
+282,2023-04-27,Electronics,Business expense,1636.01,Digital Wallet
+141,2023-04-28,Furniture,Business expense,1490.11,Credit Card
+231,2023-04-30,Electronics,Business expense,1726.11,Digital Wallet
+127,2023-05-01,Furniture,Business expense,287.64,Digital Wallet
+62,2023-05-12,Electronics,Business expense,153.61,Cash
+248,2023-05-16,Furniture,Business expense,224.9,Bank Transfer
+73,2023-05-17,Furniture,Business expense,1558.51,Cash
+70,2023-05-19,Groceries,Business expense,1051.3,Bank Transfer
+279,2023-05-19,Groceries,Business expense,994.08,Cash
+261,2023-05-20,Furniture,Business expense,1190.19,Digital Wallet
+293,2023-05-25,Groceries,Business expense,70.24,Digital Wallet
+136,2023-05-30,Electronics,Business expense,888.87,Bank Transfer
+237,2023-06-04,Clothing,Business expense,665.85,Cash
+115,2023-06-07,Groceries,Business expense,1181.58,Digital Wallet
+283,2023-06-08,Toys,Business expense,824.19,Credit Card
+284,2023-06-08,Groceries,Business expense,218.59,Credit Card
+207,2023-06-10,Toys,Business expense,513.55,Credit Card
+124,2023-06-11,Clothing,Business expense,1631.52,Bank Transfer
+246,2023-06-12,Groceries,Business expense,1254.75,Credit Card
+13,2023-06-16,Clothing,Business expense,958.83,Digital Wallet
+280,2023-06-19,Clothing,Business expense,482.83,Digital Wallet
+281,2023-06-26,Electronics,Business expense,1053.15,Digital Wallet
+22,2023-07-02,Groceries,Business expense,701.08,Cash
+242,2023-07-03,Toys,Business expense,1902.71,Credit Card
+46,2023-07-05,Toys,Business expense,513.82,Credit Card
+130,2023-07-10,Groceries,Business expense,224.38,Bank Transfer
+12,2023-07-11,Furniture,Business expense,1199.6,Cash
+32,2023-07-11,Toys,Business expense,372.92,Bank Transfer
+198,2023-07-13,Electronics,Business expense,1755.15,Bank Transfer
+143,2023-07-18,Furniture,Business expense,312.92,Credit Card
+232,2023-07-18,Groceries,Business expense,952.78,Cash
+79,2023-07-18,Toys,Business expense,921.34,Credit Card
+162,2023-07-20,Clothing,Business expense,836.46,Cash
+126,2023-07-25,Groceries,Business expense,1162.63,Credit Card
+35,2023-07-26,Toys,Business expense,656.54,Digital Wallet
+177,2023-07-27,Groceries,Business expense,1286.78,Cash
+173,2023-08-03,Toys,Business expense,742.85,Credit Card
+286,2023-08-05,Clothing,Business expense,997.3,Bank Transfer
+214,2023-08-06,Electronics,Business expense,317.61,Credit Card
+184,2023-08-11,Groceries,Business expense,1431.79,Digital Wallet
+228,2023-08-11,Electronics,Business expense,1734.49,Cash
+49,2023-08-14,Toys,Business expense,682.31,Bank Transfer
+229,2023-08-15,Furniture,Business expense,460.96,Credit Card
+88,2023-08-19,Toys,Business expense,468.97,Digital Wallet
+157,2023-08-22,Furniture,Business expense,771.23,Digital Wallet
+220,2023-08-22,Groceries,Business expense,1254.66,Cash
+268,2023-08-27,Groceries,Business expense,280.19,Credit Card
+78,2023-08-31,Clothing,Business expense,1213.61,Credit Card
+298,2023-09-03,Toys,Business expense,765.37,Credit Card
+234,2023-09-04,Furniture,Business expense,1160.01,Credit Card
+149,2023-09-04,Clothing,Business expense,1104.62,Bank Transfer
+81,2023-09-04,Electronics,Business expense,663.67,Cash
+97,2023-09-04,Groceries,Business expense,1061.75,Bank Transfer
+38,2023-09-05,Toys,Business expense,1034.76,Digital Wallet
+47,2023-09-06,Electronics,Business expense,1133.4,Cash
+135,2023-09-11,Toys,Business expense,641.87,Cash
+169,2023-09-14,Clothing,Business expense,327.84,Credit Card
+50,2023-09-15,Toys,Business expense,1547.14,Credit Card
+278,2023-09-15,Furniture,Business expense,533.34,Cash
+16,2023-09-18,Electronics,Business expense,1550.79,Credit Card
+95,2023-09-20,Electronics,Business expense,771.95,Digital Wallet
+275,2023-09-21,Clothing,Business expense,1647.49,Digital Wallet
+131,2023-09-23,Groceries,Business expense,1495.84,Cash
+250,2023-09-28,Furniture,Business expense,60.29,Digital Wallet
+247,2023-10-02,Toys,Business expense,449.02,Bank Transfer
+18,2023-10-04,Furniture,Business expense,1912.66,Bank Transfer
+163,2023-10-05,Groceries,Business expense,367.87,Digital Wallet
+24,2023-10-05,Toys,Business expense,757.73,Cash
+269,2023-10-07,Furniture,Business expense,929.45,Cash
+34,2023-10-07,Furniture,Business expense,870.89,Digital Wallet
+168,2023-10-10,Furniture,Business expense,245.72,Bank Transfer
+117,2023-10-11,Electronics,Business expense,1731.33,Bank Transfer
+42,2023-10-12,Electronics,Business expense,1829.3,Digital Wallet
+134,2023-10-17,Toys,Business expense,1683.62,Bank Transfer
+110,2023-10-18,Groceries,Business expense,1457.56,Bank Transfer
+40,2023-10-19,Furniture,Business expense,548.77,Credit Card
+84,2023-10-21,Electronics,Business expense,1714.34,Credit Card
+202,2023-10-22,Toys,Business expense,1024.17,Credit Card
+44,2023-10-23,Clothing,Business expense,699.97,Bank Transfer
+225,2023-10-23,Furniture,Business expense,1858.39,Bank Transfer
+8,2023-10-27,Furniture,Business expense,1402.77,Bank Transfer
+199,2023-10-28,Toys,Business expense,80.65,Digital Wallet
+190,2023-11-08,Toys,Business expense,222.0,Digital Wallet
+107,2023-11-10,Electronics,Business expense,776.4,Digital Wallet
+233,2023-11-10,Clothing,Business expense,1400.81,Bank Transfer
+93,2023-11-10,Clothing,Business expense,1416.97,Cash
+128,2023-11-13,Groceries,Business expense,541.34,Cash
+65,2023-11-15,Clothing,Business expense,844.49,Credit Card
+259,2023-11-23,Electronics,Business expense,1110.15,Credit Card
+195,2023-11-26,Groceries,Business expense,994.29,Bank Transfer
+263,2023-11-28,Clothing,Business expense,1030.65,Credit Card
+15,2023-11-28,Groceries,Business expense,206.7,Cash
+80,2023-12-02,Groceries,Business expense,321.2,Bank Transfer
+277,2023-12-02,Clothing,Business expense,1382.42,Digital Wallet
+167,2023-12-02,Furniture,Business expense,193.62,Bank Transfer
+10,2023-12-07,Toys,Business expense,557.57,Credit Card
+171,2023-12-08,Toys,Business expense,1581.2,Cash
+267,2023-12-09,Clothing,Business expense,1736.65,Bank Transfer
+119,2023-12-10,Toys,Business expense,39.77,Bank Transfer
+179,2023-12-13,Electronics,Business expense,1795.03,Cash
+211,2023-12-13,Toys,Business expense,1471.58,Bank Transfer
+274,2023-12-13,Furniture,Business expense,598.9,Bank Transfer
+91,2023-12-17,Clothing,Business expense,1266.33,Credit Card
+172,2023-12-19,Clothing,Business expense,1946.59,Digital Wallet
+224,2023-12-19,Furniture,Business expense,69.03,Digital Wallet
+204,2023-12-22,Electronics,Business expense,1490.63,Credit Card
+236,2023-12-26,Furniture,Business expense,708.58,Bank Transfer
+98,2023-12-26,Toys,Business expense,1815.44,Credit Card
+109,2023-12-28,Furniture,Business expense,422.46,Credit Card
+129,2023-12-30,Toys,Business expense,927.13,Cash
+265,2023-12-30,Toys,Business expense,799.26,Digital Wallet
+245,2024-01-05,Electronics,Business expense,741.79,Cash
+76,2024-01-09,Toys,Business expense,1435.67,Credit Card
+300,2024-01-18,Furniture,Business expense,1191.15,Bank Transfer
+273,2024-01-30,Toys,Business expense,1793.58,Digital Wallet
+290,2024-02-03,Electronics,Business expense,429.99,Credit Card
+103,2024-02-03,Clothing,Business expense,1880.8,Cash
+201,2024-02-05,Toys,Business expense,1375.51,Bank Transfer
+192,2024-02-05,Electronics,Business expense,902.44,Digital Wallet
+188,2024-02-05,Clothing,Business expense,1950.93,Digital Wallet
+186,2024-02-06,Electronics,Business expense,159.52,Credit Card
+145,2024-02-08,Clothing,Business expense,359.35,Cash
+112,2024-02-18,Clothing,Business expense,488.11,Digital Wallet
+187,2024-02-23,Clothing,Business expense,774.88,Cash
+113,2024-02-26,Toys,Business expense,274.74,Cash
+287,2024-03-04,Electronics,Business expense,1495.43,Credit Card
+140,2024-03-06,Electronics,Business expense,1896.02,Credit Card
+244,2024-03-06,Clothing,Business expense,1607.76,Bank Transfer
+74,2024-03-06,Furniture,Business expense,268.01,Bank Transfer
+54,2024-03-11,Electronics,Business expense,1603.63,Digital Wallet
+230,2024-03-11,Groceries,Business expense,304.66,Cash
+193,2024-03-11,Clothing,Business expense,560.11,Bank Transfer
+55,2024-03-14,Groceries,Business expense,697.29,Credit Card
+21,2024-03-14,Electronics,Business expense,790.7,Digital Wallet
+101,2024-03-21,Clothing,Business expense,369.4,Credit Card
+121,2024-03-22,Electronics,Business expense,543.59,Credit Card
+285,2024-03-23,Clothing,Business expense,1612.4,Digital Wallet
+111,2024-03-25,Electronics,Business expense,755.2,Digital Wallet
+96,2024-03-26,Clothing,Business expense,126.95,Bank Transfer
+33,2024-03-26,Clothing,Business expense,473.02,Credit Card
+144,2024-03-31,Clothing,Business expense,1398.98,Digital Wallet
+83,2024-04-07,Furniture,Business expense,1122.36,Bank Transfer
+210,2024-04-09,Groceries,Business expense,1283.04,Credit Card
+189,2024-04-13,Toys,Business expense,938.13,Credit Card
+239,2024-04-14,Toys,Business expense,715.15,Cash
+77,2024-04-15,Groceries,Business expense,1598.47,Cash
+180,2024-04-15,Furniture,Business expense,1954.82,Credit Card
+152,2024-04-16,Clothing,Business expense,1587.28,Digital Wallet
+227,2024-04-18,Toys,Business expense,1973.77,Bank Transfer
+254,2024-04-22,Clothing,Business expense,1848.56,Cash
+164,2024-04-23,Clothing,Business expense,1807.33,Digital Wallet
+253,2024-04-23,Electronics,Business expense,464.11,Bank Transfer
+142,2024-04-23,Toys,Business expense,362.18,Digital Wallet
+36,2024-05-06,Electronics,Business expense,1277.98,Digital Wallet
+206,2024-05-07,Furniture,Business expense,846.09,Cash
+251,2024-05-07,Groceries,Business expense,379.36,Bank Transfer
+31,2024-05-15,Clothing,Business expense,1972.71,Credit Card
+92,2024-05-17,Toys,Business expense,869.58,Bank Transfer
+6,2024-05-19,Furniture,Business expense,985.67,Bank Transfer
+175,2024-05-20,Furniture,Business expense,1127.35,Digital Wallet
+255,2024-05-23,Toys,Business expense,58.92,Credit Card
+1,2024-05-24,Electronics,Business expense,775.17,Bank Transfer
+53,2024-05-24,Toys,Business expense,324.8,Bank Transfer
+256,2024-05-26,Clothing,Business expense,1385.6,Credit Card
+100,2024-05-27,Groceries,Business expense,181.25,Digital Wallet
+122,2024-05-31,Toys,Business expense,113.31,Digital Wallet
+125,2024-06-01,Electronics,Business expense,768.69,Digital Wallet
+56,2024-06-05,Toys,Business expense,623.23,Cash
+213,2024-06-05,Toys,Business expense,448.3,Bank Transfer
+86,2024-06-08,Clothing,Business expense,1456.63,Credit Card
+150,2024-06-09,Furniture,Business expense,1862.37,Digital Wallet
+258,2024-06-10,Clothing,Business expense,1092.55,Cash
+197,2024-06-13,Groceries,Business expense,1639.82,Bank Transfer
+226,2024-06-14,Toys,Business expense,1069.18,Bank Transfer
+212,2024-06-15,Groceries,Business expense,777.22,Digital Wallet
+170,2024-06-21,Furniture,Business expense,1073.6,Digital Wallet
+39,2024-06-21,Groceries,Business expense,1871.69,Digital Wallet
+3,2024-06-22,Toys,Business expense,1170.17,Credit Card
+243,2024-06-23,Groceries,Business expense,767.11,Digital Wallet
+5,2024-06-26,Electronics,Business expense,351.63,Credit Card
+241,2024-06-28,Toys,Business expense,771.18,Credit Card
+68,2024-07-01,Groceries,Business expense,1251.59,Bank Transfer
+43,2024-07-06,Electronics,Business expense,862.14,Bank Transfer
+9,2024-07-07,Groceries,Business expense,185.22,Digital Wallet
+82,2024-07-07,Groceries,Business expense,343.31,Cash
+264,2024-07-11,Furniture,Business expense,1825.19,Bank Transfer
+240,2024-07-13,Groceries,Business expense,694.97,Credit Card
+114,2024-07-20,Clothing,Business expense,1965.31,Digital Wallet
+7,2024-07-20,Electronics,Business expense,973.07,Credit Card
+69,2024-07-20,Toys,Business expense,1136.4,Cash
+27,2024-07-22,Clothing,Business expense,1347.11,Cash
+151,2024-07-25,Groceries,Business expense,1453.1,Cash
+67,2024-07-26,Electronics,Business expense,879.19,Digital Wallet
+183,2024-08-02,Clothing,Business expense,1658.68,Bank Transfer
+37,2024-08-03,Clothing,Business expense,1136.58,Bank Transfer
+297,2024-08-07,Furniture,Business expense,1605.12,Cash
+276,2024-08-09,Clothing,Business expense,93.54,Bank Transfer
+270,2024-08-13,Clothing,Business expense,1292.13,Cash
+137,2024-08-14,Clothing,Business expense,1918.03,Bank Transfer
+72,2024-08-20,Toys,Business expense,1332.7,Credit Card
+25,2024-08-24,Toys,Business expense,129.96,Digital Wallet
+104,2024-08-24,Clothing,Business expense,1447.48,Cash
+66,2024-08-27,Furniture,Business expense,1638.77,Cash
+215,2024-08-28,Electronics,Business expense,1200.49,Digital Wallet
+235,2024-08-30,Toys,Business expense,730.57,Digital Wallet
+64,2024-08-31,Electronics,Business expense,813.37,Cash
+218,2024-09-01,Furniture,Business expense,195.41,Credit Card
+221,2024-09-10,Toys,Business expense,144.29,Credit Card
+20,2024-09-11,Clothing,Business expense,88.14,Credit Card
+57,2024-09-14,Groceries,Business expense,324.33,Credit Card
+63,2024-09-15,Electronics,Business expense,173.02,Bank Transfer
+194,2024-09-18,Groceries,Business expense,1142.3,Credit Card
+160,2024-09-18,Furniture,Business expense,390.87,Credit Card
+260,2024-09-19,Toys,Business expense,1271.34,Digital Wallet
+28,2024-09-21,Toys,Business expense,596.6,Cash
+271,2024-09-22,Groceries,Business expense,969.12,Credit Card
+4,2024-09-23,Clothing,Business expense,789.93,Credit Card
+156,2024-09-27,Groceries,Business expense,840.92,Cash
+196,2024-09-29,Electronics,Business expense,1882.23,Bank Transfer
+102,2024-10-05,Electronics,Business expense,1759.87,Credit Card
+262,2024-10-06,Furniture,Business expense,453.33,Bank Transfer
+288,2024-10-07,Clothing,Business expense,1566.95,Bank Transfer
+266,2024-10-08,Clothing,Business expense,500.74,Bank Transfer
+296,2024-10-08,Groceries,Business expense,1592.65,Credit Card
+41,2024-10-11,Toys,Business expense,299.98,Cash
+147,2024-10-11,Furniture,Business expense,1929.67,Credit Card
+181,2024-10-12,Clothing,Business expense,1822.57,Cash
+176,2024-10-16,Furniture,Business expense,139.73,Digital Wallet
+294,2024-10-17,Clothing,Business expense,1590.62,Bank Transfer
+154,2024-10-21,Clothing,Business expense,639.42,Credit Card
+11,2024-10-22,Toys,Business expense,1679.72,Bank Transfer
+155,2024-10-25,Clothing,Business expense,140.11,Digital Wallet
+17,2024-10-26,Clothing,Business expense,1796.64,Cash
+272,2024-11-03,Clothing,Business expense,73.11,Cash
+165,2024-11-05,Groceries,Business expense,1237.79,Cash
+208,2024-11-08,Clothing,Business expense,1488.86,Credit Card
+223,2024-11-17,Furniture,Business expense,1804.03,Bank Transfer
+60,2024-11-20,Electronics,Business expense,806.31,Cash
+26,2024-11-27,Furniture,Business expense,1058.02,Digital Wallet
+139,2024-11-29,Groceries,Business expense,1827.27,Bank Transfer
+14,2024-11-30,Groceries,Business expense,1969.05,Cash
+118,2024-12-02,Electronics,Business expense,651.08,Cash
+19,2024-12-05,Furniture,Business expense,1392.36,Cash
+148,2024-12-05,Groceries,Business expense,1068.5,Credit Card
+51,2024-12-06,Toys,Business expense,1809.8,Digital Wallet
+238,2024-12-09,Electronics,Business expense,1866.05,Cash
+289,2024-12-11,Clothing,Business expense,1499.0,Digital Wallet
+116,2024-12-11,Electronics,Business expense,1219.97,Credit Card
+108,2024-12-13,Electronics,Business expense,1218.63,Digital Wallet
+106,2024-12-16,Furniture,Business expense,1584.08,Digital Wallet
+249,2024-12-18,Clothing,Business expense,55.7,Bank Transfer
+205,2024-12-18,Electronics,Business expense,269.3,Cash
+203,2024-12-19,Electronics,Business expense,1669.8,Bank Transfer
+75,2024-12-22,Electronics,Business expense,925.59,Cash
+30,2024-12-26,Groceries,Business expense,1133.11,Bank Transfer
+185,2024-12-29,Toys,Business expense,208.96,Credit Card
+29,2024-12-31,Clothing,Business expense,677.6,Cash

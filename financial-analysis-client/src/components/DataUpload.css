@@ -1,0 +1,129 @@
+/* DataUpload.module.css */
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+
+  /* 🆕 רקע עם לוגו */
+  background-image: url("C:\\Users\\sara bismut\\Pictures\\logo1.png");
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: 80px;
+  padding-top: 100px; /* מוסיף רווח מלמעלה בשביל הלוגו */
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+  margin: 0 auto 20px;
+  display: block;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+
+h2 {
+  margin-bottom: 20px;
+  color: #222;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin: 15px auto 5px;
+  font-weight: 600;
+  color: #444;
+  text-align: left;
+  width: 80%;
+  max-width: 400px;
+}
+
+select,
+input[type="file"] {
+  display: block;
+  margin: 5px auto 15px;
+  padding: 10px;
+  width: 80%;
+  max-width: 400px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+button {
+  display: block;
+  margin: 25px auto 0;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 80%;
+  max-width: 400px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background-color: #1565c0;
+  transform: translateY(-1px);
+}
+
+
+
+.fileName {
+  color: #388e3c;
+  margin-top: 12px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.previewTable {
+  margin: 30px auto 0;
+  width: 90%;
+  max-width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #ddd;
+}
+
+.previewTable th,
+.previewTable td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.previewTable th {
+  background-color: #e3f2fd;
+  color: #0d47a1;
+  font-weight: 700;
+}
+
+.previewTable td {
+  background-color: #fafafa;
+}
+
+h1, h2, h3, h4, h5 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0d47a1;
+  font-weight: 700;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

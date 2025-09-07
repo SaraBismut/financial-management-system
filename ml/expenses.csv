@@ -1,0 +1,301 @@
+date,category,description,amount,payment_method
+2024-06-19,Utilities,Software subscription,185.2,Cash
+2024-02-20,Travel,Software subscription,263.41,PayPal
+2024-07-18,Office Supplies,Software subscription,453.18,Cash
+2024-10-13,Office Supplies,Software subscription,499.13,PayPal
+2024-09-26,Salaries,Electricity bill,213.57,PayPal
+2024-12-23,Utilities,Google Ads,179.71,Credit Card
+2024-12-06,Travel,Software subscription,338.26,Cash
+2024-11-12,Salaries,Team lunch,475.7,Bank Transfer
+2024-05-27,Office Supplies,Team lunch,174.13,PayPal
+2024-02-26,Utilities,Software subscription,427.55,PayPal
+2024-02-26,Travel,Team lunch,91.53,Cash
+2024-11-17,Office Supplies,Google Ads,50.42,Cash
+2024-11-30,Salaries,Team lunch,344.22,Cash
+2024-08-17,Utilities,Printer ink,477.93,Credit Card
+2024-06-20,Utilities,Software subscription,53.77,Cash
+2024-03-27,Utilities,Team lunch,142.93,Cash
+2024-03-19,Salaries,Printer ink,377.8,PayPal
+2024-12-26,Travel,Software subscription,424.46,Cash
+2024-08-27,Salaries,Printer ink,391.11,Credit Card
+2024-07-03,Marketing,Flight to NY,40.08,Cash
+2024-05-21,Travel,Google Ads,430.72,Cash
+2024-05-13,Salaries,Printer ink,333.85,Credit Card
+2024-10-09,Office Supplies,Software subscription,322.28,PayPal
+2024-08-16,Utilities,Google Ads,221.07,Credit Card
+2024-10-09,Salaries,Electricity bill,271.86,Bank Transfer
+2024-08-12,Office Supplies,Team lunch,399.77,Credit Card
+2024-08-07,Travel,Google Ads,136.34,Bank Transfer
+2024-02-02,Salaries,Google Ads,209.83,PayPal
+2024-02-29,Office Supplies,Team lunch,455.25,Credit Card
+2024-01-11,Marketing,Flight to NY,287.89,Bank Transfer
+2024-04-23,Office Supplies,Google Ads,366.13,PayPal
+2024-02-11,Travel,Flight to NY,91.05,Cash
+2024-06-22,Travel,Flight to NY,123.3,Bank Transfer
+2024-04-29,Utilities,Printer ink,338.8,Credit Card
+2024-10-31,Travel,Printer ink,178.43,Bank Transfer
+2024-10-13,Marketing,Printer ink,303.41,Cash
+2024-07-20,Salaries,Team lunch,41.45,Cash
+2024-05-10,Utilities,Electricity bill,155.73,Credit Card
+2024-01-07,Marketing,Electricity bill,204.8,PayPal
+2024-10-31,Salaries,Electricity bill,173.13,PayPal
+2024-07-22,Travel,Printer ink,303.76,PayPal
+2024-03-21,Marketing,Flight to NY,302.26,Bank Transfer
+2024-08-17,Salaries,Electricity bill,116.61,Bank Transfer
+2024-08-12,Travel,Google Ads,290.38,Cash
+2024-07-17,Travel,Flight to NY,248.59,Cash
+2024-11-04,Travel,Electricity bill,317.4,Bank Transfer
+2024-05-20,Marketing,Google Ads,226.84,PayPal
+2024-10-18,Utilities,Flight to NY,376.53,Bank Transfer
+2024-11-01,Marketing,Electricity bill,288.42,Credit Card
+2024-04-30,Travel,Software subscription,187.93,PayPal
+2024-04-06,Utilities,Software subscription,327.54,Bank Transfer
+2024-05-23,Utilities,Software subscription,244.38,PayPal
+2024-08-14,Travel,Software subscription,65.16,Bank Transfer
+2024-09-15,Marketing,Software subscription,161.15,PayPal
+2024-02-13,Utilities,Flight to NY,494.18,PayPal
+2024-03-12,Salaries,Printer ink,201.42,Cash
+2024-06-14,Office Supplies,Electricity bill,109.91,Credit Card
+2024-11-19,Travel,Flight to NY,263.22,Cash
+2024-12-08,Utilities,Flight to NY,164.51,Cash
+2024-12-09,Marketing,Flight to NY,218.02,PayPal
+2024-02-12,Utilities,Software subscription,307.12,PayPal
+2024-04-01,Travel,Software subscription,200.16,Bank Transfer
+2024-02-25,Utilities,Electricity bill,318.98,PayPal
+2024-08-12,Marketing,Flight to NY,187.71,Credit Card
+2024-08-30,Marketing,Printer ink,490.29,Cash
+2024-07-15,Utilities,Flight to NY,21.99,Cash
+2024-05-05,Travel,Flight to NY,235.02,PayPal
+2024-07-21,Marketing,Google Ads,186.24,PayPal
+2024-11-21,Office Supplies,Software subscription,430.17,Credit Card
+2024-02-09,Salaries,Electricity bill,372.14,PayPal
+2024-11-30,Utilities,Flight to NY,320.39,Bank Transfer
+2024-04-23,Salaries,Flight to NY,34.26,Cash
+2024-03-18,Travel,Team lunch,231.81,Cash
+2024-03-05,Office Supplies,Team lunch,181.83,Bank Transfer
+2024-07-05,Salaries,Google Ads,269.59,PayPal
+2024-04-11,Travel,Team lunch,264.12,Cash
+2024-06-19,Office Supplies,Software subscription,491.11,Cash
+2024-04-07,Marketing,Electricity bill,154.22,PayPal
+2024-02-05,Salaries,Electricity bill,399.18,PayPal
+2024-12-16,Office Supplies,Team lunch,370.53,Credit Card
+2024-04-06,Office Supplies,Printer ink,296.93,Cash
+2024-05-31,Travel,Flight to NY,326.09,Bank Transfer
+2024-07-11,Travel,Google Ads,124.18,Bank Transfer
+2024-04-24,Marketing,Electricity bill,403.24,Credit Card
+2024-03-04,Office Supplies,Printer ink,101.5,PayPal
+2024-09-28,Utilities,Electricity bill,471.27,Credit Card
+2024-05-22,Travel,Printer ink,470.35,Credit Card
+2024-09-08,Utilities,Software subscription,316.04,Credit Card
+2024-04-12,Marketing,Team lunch,153.82,Bank Transfer
+2024-10-09,Marketing,Electricity bill,277.32,PayPal
+2024-06-06,Travel,Printer ink,474.17,Cash
+2024-10-01,Travel,Team lunch,316.51,Cash
+2024-11-08,Salaries,Software subscription,264.41,PayPal
+2024-12-01,Travel,Team lunch,245.03,Cash
+2024-09-21,Salaries,Software subscription,318.46,Bank Transfer
+2024-11-28,Salaries,Team lunch,118.49,Cash
+2024-07-24,Salaries,Electricity bill,332.74,Bank Transfer
+2024-01-19,Salaries,Team lunch,221.56,PayPal
+2024-01-15,Office Supplies,Flight to NY,487.72,Bank Transfer
+2024-12-11,Travel,Electricity bill,485.97,Bank Transfer
+2024-02-27,Office Supplies,Printer ink,399.14,Cash
+2024-07-23,Salaries,Flight to NY,256.94,PayPal
+2024-06-21,Marketing,Electricity bill,450.99,Cash
+2024-08-18,Office Supplies,Flight to NY,388.53,Bank Transfer
+2024-12-18,Office Supplies,Flight to NY,268.43,Credit Card
+2024-01-02,Office Supplies,Printer ink,459.66,Cash
+2024-01-29,Marketing,Software subscription,271.46,Bank Transfer
+2024-10-07,Salaries,Google Ads,428.15,PayPal
+2024-07-06,Travel,Electricity bill,344.05,PayPal
+2024-02-01,Utilities,Electricity bill,144.68,Credit Card
+2024-10-08,Salaries,Flight to NY,353.19,Credit Card
+2024-10-19,Office Supplies,Google Ads,385.94,Bank Transfer
+2024-08-01,Marketing,Printer ink,267.43,PayPal
+2024-11-11,Travel,Electricity bill,235.7,PayPal
+2024-06-07,Office Supplies,Software subscription,373.66,Bank Transfer
+2024-11-11,Travel,Printer ink,330.05,PayPal
+2024-06-04,Office Supplies,Flight to NY,355.31,Cash
+2024-05-10,Salaries,Software subscription,296.42,Credit Card
+2024-11-24,Travel,Software subscription,78.69,Bank Transfer
+2024-09-18,Salaries,Team lunch,288.79,Bank Transfer
+2024-05-03,Utilities,Flight to NY,149.55,Credit Card
+2024-09-20,Salaries,Software subscription,322.21,Cash
+2024-01-20,Marketing,Software subscription,352.56,PayPal
+2024-02-02,Office Supplies,Electricity bill,284.34,PayPal
+2024-07-23,Travel,Flight to NY,174.99,Cash
+2024-03-01,Travel,Team lunch,369.89,PayPal
+2024-01-08,Marketing,Team lunch,290.87,Bank Transfer
+2024-04-03,Marketing,Team lunch,280.82,Bank Transfer
+2024-05-02,Office Supplies,Team lunch,22.46,PayPal
+2024-12-14,Salaries,Software subscription,460.47,PayPal
+2024-05-11,Office Supplies,Electricity bill,192.27,PayPal
+2024-10-14,Salaries,Team lunch,27.46,Credit Card
+2024-09-12,Salaries,Google Ads,246.97,Credit Card
+2024-03-02,Office Supplies,Team lunch,336.15,PayPal
+2024-04-13,Salaries,Flight to NY,303.37,Cash
+2024-08-23,Marketing,Electricity bill,128.82,Bank Transfer
+2024-05-22,Travel,Printer ink,285.85,Cash
+2024-10-11,Office Supplies,Printer ink,205.13,Credit Card
+2024-08-16,Utilities,Printer ink,136.03,PayPal
+2024-03-31,Marketing,Team lunch,244.81,Cash
+2024-01-06,Utilities,Electricity bill,180.41,PayPal
+2024-08-24,Utilities,Printer ink,178.03,Cash
+2024-02-25,Salaries,Electricity bill,458.23,PayPal
+2024-02-02,Travel,Team lunch,123.92,PayPal
+2024-11-19,Marketing,Flight to NY,471.27,PayPal
+2024-02-15,Salaries,Electricity bill,403.56,PayPal
+2024-10-17,Utilities,Google Ads,328.03,Credit Card
+2024-04-20,Utilities,Flight to NY,496.21,Credit Card
+2024-05-19,Salaries,Electricity bill,464.9,PayPal
+2024-11-03,Office Supplies,Team lunch,121.1,Cash
+2024-03-29,Marketing,Software subscription,186.76,Credit Card
+2024-05-10,Travel,Flight to NY,138.97,Bank Transfer
+2024-09-25,Salaries,Printer ink,358.09,Bank Transfer
+2024-06-02,Marketing,Google Ads,43.89,Credit Card
+2024-05-10,Salaries,Google Ads,57.83,PayPal
+2024-06-26,Travel,Electricity bill,292.01,Credit Card
+2024-12-07,Utilities,Google Ads,482.58,Bank Transfer
+2024-11-12,Marketing,Flight to NY,499.12,Cash
+2024-03-13,Salaries,Flight to NY,357.09,PayPal
+2024-01-15,Utilities,Software subscription,192.67,PayPal
+2024-12-16,Utilities,Software subscription,150.55,Cash
+2024-01-22,Marketing,Team lunch,403.46,Bank Transfer
+2024-08-01,Travel,Printer ink,280.05,PayPal
+2024-01-26,Travel,Team lunch,45.06,Credit Card
+2024-10-08,Marketing,Google Ads,246.49,Cash
+2024-01-03,Travel,Team lunch,118.28,Credit Card
+2024-09-08,Marketing,Team lunch,400.03,PayPal
+2024-06-26,Salaries,Google Ads,310.53,PayPal
+2024-04-27,Marketing,Software subscription,242.66,Credit Card
+2024-01-02,Salaries,Electricity bill,269.16,Bank Transfer
+2024-05-29,Salaries,Team lunch,431.35,Bank Transfer
+2024-01-16,Travel,Team lunch,285.94,Credit Card
+2024-06-22,Utilities,Google Ads,95.46,Bank Transfer
+2024-07-04,Utilities,Printer ink,183.49,PayPal
+2024-10-05,Travel,Printer ink,50.89,PayPal
+2024-02-23,Utilities,Flight to NY,212.6,Cash
+2024-12-09,Salaries,Flight to NY,214.4,Bank Transfer
+2024-11-09,Travel,Google Ads,420.6,Cash
+2024-06-11,Travel,Google Ads,50.97,Credit Card
+2024-03-14,Travel,Printer ink,179.89,PayPal
+2024-11-10,Salaries,Printer ink,139.56,Cash
+2024-08-20,Office Supplies,Electricity bill,224.0,Cash
+2024-02-19,Travel,Software subscription,296.3,Bank Transfer
+2024-12-30,Utilities,Printer ink,149.45,Bank Transfer
+2024-11-12,Salaries,Flight to NY,109.33,Cash
+2024-02-21,Travel,Google Ads,474.05,Credit Card
+2024-10-14,Utilities,Team lunch,197.24,PayPal
+2024-08-11,Travel,Team lunch,85.27,Bank Transfer
+2024-12-25,Utilities,Software subscription,72.32,Bank Transfer
+2024-04-11,Office Supplies,Electricity bill,119.55,Bank Transfer
+2024-10-31,Office Supplies,Google Ads,258.56,Credit Card
+2024-10-24,Marketing,Electricity bill,205.6,Credit Card
+2024-08-07,Marketing,Software subscription,131.72,Bank Transfer
+2024-08-03,Office Supplies,Team lunch,164.18,Bank Transfer
+2024-12-27,Salaries,Printer ink,427.71,PayPal
+2024-10-13,Salaries,Electricity bill,65.73,Credit Card
+2024-03-16,Utilities,Printer ink,380.48,Credit Card
+2024-08-29,Office Supplies,Software subscription,387.06,Bank Transfer
+2024-08-11,Travel,Software subscription,384.98,Bank Transfer
+2024-04-25,Salaries,Printer ink,49.22,Cash
+2024-12-24,Salaries,Team lunch,162.97,Bank Transfer
+2024-12-02,Office Supplies,Electricity bill,268.78,Bank Transfer
+2024-09-17,Salaries,Software subscription,233.31,Cash
+2024-05-14,Marketing,Software subscription,255.93,Cash
+2024-05-25,Salaries,Electricity bill,251.45,PayPal
+2024-12-31,Salaries,Printer ink,247.42,Cash
+2024-11-27,Marketing,Flight to NY,30.3,Bank Transfer
+2024-01-20,Marketing,Team lunch,380.43,PayPal
+2024-01-18,Office Supplies,Team lunch,119.79,Bank Transfer
+2024-07-20,Office Supplies,Software subscription,486.96,Bank Transfer
+2024-10-06,Office Supplies,Electricity bill,334.65,PayPal
+2024-01-25,Office Supplies,Google Ads,168.18,Cash
+2024-11-11,Travel,Team lunch,154.96,Cash
+2024-06-18,Utilities,Printer ink,167.84,PayPal
+2024-06-23,Utilities,Printer ink,269.66,PayPal
+2024-05-13,Marketing,Flight to NY,335.82,Cash
+2024-11-17,Office Supplies,Electricity bill,378.35,Bank Transfer
+2024-08-26,Travel,Flight to NY,87.44,PayPal
+2024-10-06,Utilities,Flight to NY,65.79,Bank Transfer
+2024-09-22,Utilities,Flight to NY,391.58,PayPal
+2024-12-21,Office Supplies,Printer ink,461.55,PayPal
+2024-11-06,Marketing,Printer ink,301.99,Cash
+2024-04-02,Salaries,Software subscription,382.24,Credit Card
+2024-09-23,Office Supplies,Software subscription,447.67,Cash
+2024-10-06,Office Supplies,Electricity bill,188.74,Credit Card
+2024-02-28,Travel,Team lunch,492.87,Cash
+2024-10-11,Travel,Printer ink,374.14,Bank Transfer
+2024-05-21,Office Supplies,Team lunch,146.13,PayPal
+2024-10-23,Salaries,Printer ink,326.08,PayPal
+2024-10-27,Office Supplies,Team lunch,33.32,Cash
+2024-01-15,Utilities,Flight to NY,397.61,Credit Card
+2024-05-30,Office Supplies,Flight to NY,247.63,Cash
+2024-03-04,Salaries,Team lunch,326.88,Credit Card
+2024-05-15,Utilities,Printer ink,91.33,Credit Card
+2024-04-10,Office Supplies,Team lunch,168.63,PayPal
+2024-02-15,Marketing,Team lunch,155.82,Cash
+2024-09-04,Salaries,Team lunch,44.33,Credit Card
+2024-12-03,Marketing,Electricity bill,341.57,Credit Card
+2024-09-25,Utilities,Flight to NY,447.16,PayPal
+2024-11-13,Salaries,Flight to NY,330.41,Bank Transfer
+2024-11-22,Travel,Printer ink,468.8,Cash
+2024-01-13,Marketing,Software subscription,139.25,Cash
+2024-04-19,Marketing,Software subscription,267.96,Bank Transfer
+2024-12-27,Marketing,Flight to NY,172.58,Bank Transfer
+2024-11-29,Travel,Electricity bill,210.38,Credit Card
+2024-03-08,Salaries,Team lunch,143.84,Bank Transfer
+2024-06-06,Office Supplies,Flight to NY,177.76,PayPal
+2024-09-10,Salaries,Electricity bill,344.84,PayPal
+2024-02-27,Office Supplies,Printer ink,453.09,PayPal
+2024-12-30,Salaries,Google Ads,76.66,Credit Card
+2024-07-31,Travel,Google Ads,359.27,Credit Card
+2024-10-13,Salaries,Google Ads,431.14,Credit Card
+2024-10-03,Utilities,Team lunch,377.52,PayPal
+2024-02-25,Marketing,Flight to NY,224.34,PayPal
+2024-01-06,Office Supplies,Google Ads,492.19,Cash
+2024-08-31,Travel,Google Ads,422.96,Cash
+2024-12-22,Utilities,Printer ink,137.34,Cash
+2024-08-22,Salaries,Team lunch,137.78,Credit Card
+2024-06-21,Marketing,Electricity bill,453.61,Cash
+2024-03-02,Marketing,Google Ads,357.37,Bank Transfer
+2024-06-25,Marketing,Printer ink,329.9,Bank Transfer
+2024-10-31,Travel,Flight to NY,171.62,PayPal
+2024-08-14,Utilities,Software subscription,438.5,Cash
+2024-03-11,Salaries,Software subscription,289.85,Bank Transfer
+2024-07-27,Salaries,Team lunch,168.18,Bank Transfer
+2024-01-11,Travel,Team lunch,118.76,PayPal
+2024-06-19,Travel,Electricity bill,435.83,PayPal
+2024-02-23,Travel,Google Ads,360.66,Bank Transfer
+2024-01-26,Utilities,Software subscription,145.22,Credit Card
+2024-03-09,Utilities,Software subscription,152.54,PayPal
+2024-10-03,Marketing,Software subscription,300.97,Bank Transfer
+2024-12-01,Travel,Team lunch,89.66,PayPal
+2024-08-31,Travel,Software subscription,138.06,Bank Transfer
+2024-09-13,Office Supplies,Team lunch,221.52,PayPal
+2024-08-01,Marketing,Google Ads,173.79,Credit Card
+2024-01-27,Office Supplies,Software subscription,284.52,PayPal
+2024-06-27,Travel,Team lunch,399.01,PayPal
+2024-06-24,Marketing,Printer ink,212.86,Bank Transfer
+2024-11-18,Utilities,Software subscription,453.7,PayPal
+2024-11-01,Travel,Printer ink,152.98,PayPal
+2024-03-04,Utilities,Electricity bill,450.44,Bank Transfer
+2024-10-10,Marketing,Electricity bill,199.15,Cash
+2024-09-29,Office Supplies,Google Ads,460.06,PayPal
+2024-07-29,Travel,Google Ads,132.9,Credit Card
+2024-05-31,Travel,Team lunch,259.57,PayPal
+2024-11-15,Salaries,Google Ads,283.31,PayPal
+2024-10-23,Utilities,Software subscription,179.78,PayPal
+2024-09-08,Marketing,Printer ink,222.82,Cash
+2024-09-08,Travel,Electricity bill,443.32,Credit Card
+2024-09-04,Marketing,Software subscription,211.88,Bank Transfer
+2024-11-08,Travel,Flight to NY,262.85,Cash
+2024-04-07,Salaries,Printer ink,233.23,Credit Card
+2024-05-04,Utilities,Electricity bill,313.96,Bank Transfer
+2024-12-01,Utilities,Team lunch,220.3,Credit Card
+2024-05-15,Office Supplies,Software subscription,400.51,PayPal
+2024-02-15,Utilities,Electricity bill,473.7,Bank Transfer
+2024-01-27,Office Supplies,Google Ads,20.17,Credit Card
+2024-07-05,Salaries,Software subscription,376.6,PayPal
+2024-06-29,Salaries,Software subscription,393.6,PayPal
+2024-03-12,Marketing,Software subscription,490.4,PayPal

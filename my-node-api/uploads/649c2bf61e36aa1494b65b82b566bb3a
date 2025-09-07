@@ -1,0 +1,101 @@
+product_id,name,category,cost_price,selling_price,stock_quantity
+1,Laptop Model-397,Laptop,851.39,1231.39,11
+2,Microwave Model-212,Microwave,153.14,212.91,92
+3,Speaker Model-287,Speaker,1384.87,1984.91,71
+4,Headphones Model-842,Headphones,1216.94,1562.16,34
+5,Washing Machine Model-033,Washing Machine,402.9,572.78,19
+6,Camera Model-213,Camera,691.05,974.55,53
+7,TV Model-117,TV,1188.55,1753.49,36
+8,Camera Model-970,Camera,1415.43,1588.57,39
+9,Tablet Model-072,Tablet,989.73,1466.15,38
+10,TV Model-780,TV,1159.77,1588.03,69
+11,Smartphone Model-793,Smartphone,1049.19,1259.77,89
+12,Speaker Model-938,Speaker,1933.86,2610.14,65
+13,Tablet Model-711,Tablet,142.13,208.32,96
+14,Microwave Model-398,Microwave,1745.28,2514.73,11
+15,Refrigerator Model-235,Refrigerator,130.01,161.24,63
+16,Camera Model-773,Camera,180.86,218.13,74
+17,Laptop Model-265,Laptop,1292.46,1776.14,73
+18,Washing Machine Model-807,Washing Machine,857.77,1099.03,38
+19,Microwave Model-750,Microwave,187.38,270.55,65
+20,TV Model-263,TV,1449.46,1988.28,93
+21,Tablet Model-702,Tablet,1090.24,1541.22,60
+22,Refrigerator Model-151,Refrigerator,1776.73,2048.34,82
+23,Smartphone Model-931,Smartphone,1623.2,2017.74,80
+24,Speaker Model-353,Speaker,1737.96,2124.89,38
+25,Speaker Model-380,Speaker,468.87,653.82,20
+26,Speaker Model-990,Speaker,381.71,523.76,81
+27,Headphones Model-386,Headphones,923.56,1341.65,99
+28,Camera Model-139,Camera,466.39,582.0,47
+29,Refrigerator Model-257,Refrigerator,752.97,836.66,43
+30,Microwave Model-237,Microwave,1951.09,2425.35,21
+31,TV Model-298,TV,1489.26,1828.97,34
+32,Smartphone Model-924,Smartphone,519.36,749.27,42
+33,Laptop Model-776,Laptop,335.83,443.46,62
+34,Washing Machine Model-879,Washing Machine,804.89,1079.27,30
+35,Speaker Model-000,Speaker,469.15,551.81,62
+36,Laptop Model-401,Laptop,1903.69,2719.03,68
+37,TV Model-719,TV,524.22,635.98,14
+38,Headphones Model-434,Headphones,1146.54,1385.95,32
+39,Camera Model-777,Camera,239.78,279.51,97
+40,Tablet Model-649,Tablet,1350.28,1544.58,16
+41,Headphones Model-518,Headphones,251.65,343.86,83
+42,Microwave Model-622,Microwave,1407.76,1729.4,73
+43,Laptop Model-762,Laptop,1124.68,1237.74,47
+44,Tablet Model-453,Tablet,926.43,1100.43,52
+45,Refrigerator Model-934,Refrigerator,1412.52,1714.5,80
+46,Refrigerator Model-601,Refrigerator,1108.4,1639.73,35
+47,Smartphone Model-362,Smartphone,513.66,746.85,79
+48,Laptop Model-885,Laptop,1336.64,1684.6,12
+49,Headphones Model-818,Headphones,783.1,963.03,29
+50,Camera Model-912,Camera,1864.15,2367.54,77
+51,Speaker Model-420,Speaker,1507.81,2009.46,55
+52,Laptop Model-463,Laptop,1219.34,1665.51,23
+53,Headphones Model-954,Headphones,795.4,996.82,94
+54,Headphones Model-876,Headphones,827.06,1110.0,60
+55,Microwave Model-380,Microwave,359.57,513.65,43
+56,Tablet Model-208,Tablet,142.39,199.72,69
+57,Washing Machine Model-489,Washing Machine,645.77,740.82,91
+58,TV Model-856,TV,1261.55,1556.38,65
+59,Washing Machine Model-128,Washing Machine,1820.99,2694.46,28
+60,Washing Machine Model-939,Washing Machine,544.85,790.49,37
+61,Tablet Model-933,Tablet,1935.26,2600.67,38
+62,Refrigerator Model-978,Refrigerator,1548.8,2289.47,27
+63,Laptop Model-400,Laptop,1122.21,1516.86,68
+64,Tablet Model-802,Tablet,160.94,188.21,60
+65,Camera Model-196,Camera,176.33,255.43,56
+66,Speaker Model-420,Speaker,1468.5,1861.05,24
+67,Washing Machine Model-707,Washing Machine,747.1,1116.87,41
+68,Smartphone Model-978,Smartphone,1869.46,2775.25,16
+69,Laptop Model-755,Laptop,1780.96,2163.78,89
+70,Headphones Model-916,Headphones,1777.8,2424.81,65
+71,Camera Model-023,Camera,717.3,1044.7,19
+72,Camera Model-373,Camera,1147.53,1654.58,88
+73,Washing Machine Model-532,Washing Machine,1864.93,2276.0,29
+74,Laptop Model-211,Laptop,603.7,870.03,36
+75,Microwave Model-919,Microwave,1748.01,2561.21,52
+76,Microwave Model-631,Microwave,1988.93,2655.84,27
+77,Speaker Model-797,Speaker,1719.76,2219.07,59
+78,TV Model-098,TV,1018.27,1258.12,29
+79,TV Model-443,TV,1335.23,1875.93,99
+80,Camera Model-265,Camera,704.04,1030.21,40
+81,Laptop Model-394,Laptop,229.0,322.59,45
+82,Smartphone Model-341,Smartphone,313.91,376.0,13
+83,Refrigerator Model-726,Refrigerator,302.07,404.1,77
+84,TV Model-958,TV,1835.97,2511.01,23
+85,Refrigerator Model-879,Refrigerator,379.95,482.57,43
+86,Washing Machine Model-388,Washing Machine,1510.98,2194.42,81
+87,Smartphone Model-690,Smartphone,1956.08,2258.5,81
+88,Camera Model-443,Camera,299.9,362.55,33
+89,Refrigerator Model-508,Refrigerator,1650.77,1867.9,34
+90,Laptop Model-378,Laptop,1695.61,2314.26,30
+91,Tablet Model-642,Tablet,1717.78,2183.97,22
+92,Refrigerator Model-820,Refrigerator,1354.52,1817.36,71
+93,TV Model-357,TV,236.89,276.14,59
+94,Laptop Model-868,Laptop,1919.21,2710.87,42
+95,Microwave Model-866,Microwave,1465.7,1832.85,56
+96,Tablet Model-034,Tablet,1297.96,1607.89,50
+97,Tablet Model-918,Tablet,707.21,1017.2,51
+98,Washing Machine Model-013,Washing Machine,1354.73,1970.92,38
+99,TV Model-551,TV,827.57,1024.2,93
+100,Camera Model-703,Camera,330.79,434.27,15

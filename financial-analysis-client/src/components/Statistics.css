@@ -1,0 +1,148 @@
+/* Statistics.css */
+
+.statistics-container {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
+    text-align: center; /* מרכז את כל התוכן בתוך הקונטיינר */
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.test-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* מרכז את הפורם עצמו */
+    gap: 15px; /* רווח בין קבוצות הפורם */
+    margin-bottom: 30px;
+}
+
+.form-group {
+    width: 100%; /* יתפוס את כל הרוחב הזמין */
+    max-width: 400px; /* הגבל רוחב מקסימלי לשדות הקלט */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* יישור טקסט לשמאל בתוך הקבוצה */
+    text-align: left; /* יישור טקסט לשמאל עבור התוויות */
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box; /* כולל padding ו-border ברוחב */
+}
+
+/* מרכוז שדות הקלט בתוך ה-form-group */
+.centered-input {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* מרכז את התווית והקלט */
+}
+
+.centered-input label {
+    width: 100%; /* התווית תתפרש על כל הרוחב */
+    text-align: center; /* מרכז את טקסט התווית */
+}
+
+.centered-input input,
+.centered-input select {
+    width: 80%; /* התאמת רוחב שדה הקלט */
+    margin: 0 auto; /* מרכז את הקלט עצמו */
+}
+
+
+.submit-button {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+.submit-button:hover {
+    background-color: #0056b3;
+}
+
+.error-message {
+    color: #dc3545;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.results-container {
+    background-color: #e9ecef;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+    text-align: left; /* יישור התוצאות לשמאל */
+}
+
+.results-container h2 {
+    color: #333;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.results-container p {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.results-container strong {
+    color: #333;
+}
+
+.results-container ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.results-container ul li {
+    background-color: #f1f3f5;
+    padding: 8px 12px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+}
+
+/* התאמות נוספות עבור מובייל */
+@media (max-width: 600px) {
+    .statistics-container {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="number"],
+    .form-group select {
+        font-size: 14px;
+    }
+
+    .submit-button {
+        padding: 10px 20px;
+        font-size: 16px;
+    }
+}
